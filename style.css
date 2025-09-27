@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  background-image: url(./office-leather-desk-table-calculator-600nw-516570586.webp);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  
+}
+
+#launcher {
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+#launcher img {
+  width: 100px;
+  height: 100px;
+}
+
+#launcher p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+#launcher:hover {
+  transform: scale(1.05);
+}
+
+.calculator {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  width: 320px;
+  color: #000;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.display {
+  height: 60px;
+  background-color: #000;
+  color: #0f0;
+  font-size: 2rem;
+  text-align: right;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  padding: 20px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background-color: #f1f1f1;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #ddd;
+}
+
+.operator {
+  background-color: #ff9f43;
+  color: white;
+}
+
+.equal {
+  grid-column: span 2;
+  background-color: #00b894;
+  color: white;
+}
